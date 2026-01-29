@@ -1,7 +1,5 @@
 # Ejercicio Práctico n°4: Actividad de aprendizaje: SQL
 
-## Instrucciones:
-
 Consideré la tabla serie_netflix (actividad5.sql).
 
 Trabajé con una base de datos de series de Netflix para realizar diversas consultas SQL que incluyen inserción, actualización, eliminación y consultas avanzadas con filtros y operaciones aritméticas.
