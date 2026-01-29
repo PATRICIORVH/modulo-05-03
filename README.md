@@ -1,4 +1,4 @@
-# Actividad de aprendizaje: SQL
+# Ejercicio Práctico n°4: Actividad de aprendizaje: SQL
 
 ## Instrucciones:
 
